@@ -1,0 +1,10 @@
+Título: Arquitectura Hexagonal (Ports & Adapters)
+
+La arquitectura hexagonal, propuesta por Alistair Cockburn, busca separar el núcleo de la aplicación de los detalles técnicos (bases de datos, frameworks, UI).
+
+Beneficios:
+- Independencia del framework
+- Facilita el testing
+- Mejora la mantenibilidad
+
+En este proyecto estamos usando exactamente esta arquitectura.

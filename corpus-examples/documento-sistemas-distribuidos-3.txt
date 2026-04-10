@@ -1,0 +1,10 @@
+Título: CAP Theorem en Sistemas Distribuidos
+
+El teorema CAP establece que un sistema distribuido solo puede garantizar dos de las tres propiedades siguientes:
+- Consistency (Consistencia)
+- Availability (Disponibilidad)
+- Partition Tolerance (Tolerancia a particiones)
+
+Ejemplos:
+- Bases de datos CP: MongoDB (modo fuerte)
+- Bases de datos AP: Cassandra

@@ -1,0 +1,11 @@
+Título: Introducción a los Sistemas Distribuidos
+
+Un sistema distribuido es un conjunto de computadoras independientes que se comunican entre sí a través de una red para lograr un objetivo común. A diferencia de un sistema centralizado, no existe un solo punto de control.
+
+Características principales:
+- Escalabilidad
+- Tolerancia a fallos
+- Transparencia de ubicación
+- Consistencia eventual
+
+Ejemplo clásico: Google, Netflix o WhatsApp.

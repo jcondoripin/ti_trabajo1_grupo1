@@ -1,0 +1,11 @@
+Título: Ejemplo de Sistema P2P
+
+En un sistema peer-to-peer (P2P) cada nodo actúa tanto como cliente como servidor. 
+No existe un servidor central.
+
+Ventajas:
+- Escalabilidad horizontal
+- Tolerancia a fallos
+- Bajo costo de infraestructura
+
+Ejemplos reales: BitTorrent, IPFS, blockchain.

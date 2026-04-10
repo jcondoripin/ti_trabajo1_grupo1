@@ -1,0 +1,11 @@
+Título: Algoritmo Raft - Consenso Distribuido
+
+Raft es un algoritmo de consenso diseñado para ser fácil de entender y implementar. Divide el problema en tres subproblemas:
+1. Elección de líder
+2. Replicación de logs
+3. Seguridad
+
+Ventajas sobre Paxos:
+- Más simple
+- Más estructurado
+- Mejor legibilidad del código
